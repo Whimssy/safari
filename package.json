@@ -1,0 +1,19 @@
+{
+  "name": "cities-ride",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Cities Ride - Long-distance taxi platform for Kenya",
+  "scripts": {
+    "dev:passenger": "pnpm --filter passenger-app dev",
+    "dev:driver": "pnpm --filter driver-app dev",
+    "dev:admin": "pnpm --filter admin-dashboard dev",
+    "build:passenger": "pnpm --filter passenger-app build",
+    "build:driver": "pnpm --filter driver-app build",
+    "build:admin": "pnpm --filter admin-dashboard build",
+    "build": "pnpm -r build"
+  },
+  "devDependencies": {
+    "typescript": "^5.3.3"
+  }
+}
+
